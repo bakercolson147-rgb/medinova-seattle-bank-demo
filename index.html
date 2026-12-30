@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Investor preview of the fictional Medinova Seattle Bank concept. Sample data only; no banking services are provided."
+    />
+    <meta name="theme-color" content="#f6f7f2" />
+    <title>Medinova Seattle Bank — Investor Preview</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="demo-note">
+      <span class="demo-note__dot" aria-hidden="true"></span>
+      Investor preview · Fictional concept · Sample data only — no banking services
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Medinova Seattle Bank home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M20 4 35 12.5v15L20 36 5 27.5v-15L20 4Z" stroke="currentColor" stroke-width="2" />
+            <path d="M20 11v18M11 20h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__name">medinova<span>seattle bank</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#accounts">Banking</a>
+        <a href="#features">Why Medinova</a>
+        <a href="#community">Our Seattle</a>
+      </nav>
+      <div class="header-actions">
+        <button class="button button--text" type="button" data-dialog="login">Investor preview <span aria-hidden="true">↗</span></button>
+        <a class="button button--dark button--small" href="#accounts">Explore accounts <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero section-shell">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__line"></span> YOUR MONEY, YOUR NORTH STAR</p>
+          <h1>A little more<br />room to <em>grow.</em></h1>
+          <p class="hero__intro">
+            Banking for real life, right here in Seattle. Make your money feel a little more like yours.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--dark" href="#accounts">Find your kind of banking <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#features">Get to know us <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero__footnote">
+            <span class="avatar-stack" aria-hidden="true"><i>J</i><i>M</i><i>A</i></span>
+            <span>Rooted in Seattle. Here for your next.</span>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-label="Preview of the Medinova online banking dashboard">
+          <div class="visual-sun" aria-hidden="true"></div>
+          <div class="dashboard-card">
+            <div class="dashboard-card__top">
+              <div>
+                <span class="dashboard-card__label">SIMULATED CUSTOMER ACCOUNT</span>
+                <h2>Your money, at a glance.</h2>
+              </div>
+              <span class="online-indicator" aria-label="Online"></span>
+            </div>
+            <div class="account-total">
+              <span class="account-total__label">Sample total balance · simulated</span>
+              <button class="balance-toggle" type="button" aria-label="Hide balances" aria-pressed="false">◉</button>
+              <strong data-balance="€24,680.42">€24,680.42</strong>
+              <span class="account-total__change"><span aria-hidden="true">↗</span> +€1,240.80 <span>sample change this month</span></span>
+            </div>
+            <div class="chart-wrap">
+              <div class="chart-labels"><span>YOUR SAVINGS</span><span>LAST 6 MONTHS</span></div>
+              <svg class="balance-chart" viewBox="0 0 480 122" role="img" aria-label="Savings trend rising steadily over six months">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
+                    <stop offset="0%" stop-color="#83b8a4" stop-opacity=".28" />
+                    <stop offset="100%" stop-color="#83b8a4" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path d="M0 100 C35 94 44 82 79 86 S128 75 159 81 S205 58 240 67 S292 40 321 49 S371 26 399 35 S449 11 480 15V122H0Z" fill="url(#chartFill)" />
+                <path d="M0 100 C35 94 44 82 79 86 S128 75 159 81 S205 58 240 67 S292 40 321 49 S371 26 399 35 S449 11 480 15" fill="none" stroke="#477e69" stroke-width="3" stroke-linecap="round" />
+                <circle cx="480" cy="15" r="5" fill="#477e69" stroke="#fff" stroke-width="3" />
+              </svg>
+              <div class="chart-months"><span>OCT</span><span>NOV</span><span>DEC</span><span>JAN</span><span>FEB</span><span>MAR</span></div>
+            </div>
+            <div class="account-list">
+              <div class="account-row">
+                <span class="account-icon account-icon--green" aria-hidden="true">↗</span>
+                <span class="account-row__name">Everyday checking<small>•••• 4829</small></span>
+                <strong data-balance="€4,280.42">€4,280.42</strong>
+              </div>
+              <div class="account-row">
+                <span class="account-icon account-icon--peach" aria-hidden="true">✳</span>
+                <span class="account-row__name">Rainy day savings<small>•••• 1906</small></span>
+                <strong data-balance="€20,400.00">€20,400.00</strong>
+              </div>
+            </div>
+            <div class="dashboard-card__bottom"><span>All accounts are looking good</span><span class="status-check" aria-hidden="true">✓</span></div>
+          </div>
+          <div class="floating-note">
+            <span class="floating-note__icon" aria-hidden="true">✳</span>
+            <span><strong>Little by little</strong><small>your savings are growing</small></span>
+          </div>
+          <span class="visual-caption">GOOD THINGS GROW HERE · SEATTLE, WA</span>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Our approach">
+        <div><span class="trust-strip__icon" aria-hidden="true">✳</span><span>Made for your everyday</span></div>
+        <div><span class="trust-strip__icon" aria-hidden="true">⌂</span><span>Proudly Pacific Northwest</span></div>
+        <div><span class="trust-strip__icon" aria-hidden="true">♡</span><span>People-first, always</span></div>
+      </section>
+
+      <section class="accounts-section section-shell" id="accounts">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> A GOOD PLACE TO START</p>
+            <h2>Banking that feels<br />like <em>your kind</em> of thing.</h2>
+          </div>
+          <p>For the everyday, the someday, and all the little moments in between.</p>
+        </div>
+        <div class="account-cards">
+          <article class="product-card product-card--green">
+            <div class="product-card__top"><span class="product-icon" aria-hidden="true">↗</span><span class="product-tag">THE DAILY DRIVER</span></div>
+            <h3>Everyday checking</h3>
+            <p>A little less fuss. A lot more feeling good about payday.</p>
+            <a href="#contact" class="text-link">Take a closer look <span aria-hidden="true">↗</span></a>
+            <span class="product-card__decoration" aria-hidden="true">01</span>
+          </article>
+          <article class="product-card product-card--sand">
+            <div class="product-card__top"><span class="product-icon" aria-hidden="true">✳</span><span class="product-tag">FOR A RAINY DAY</span></div>
+            <h3>Growing savings</h3>
+            <p>For the big plans, the just-in-case, and the little wins.</p>
+            <a href="#contact" class="text-link">See how it grows <span aria-hidden="true">↗</span></a>
+            <span class="product-card__decoration" aria-hidden="true">02</span>
+          </article>
+          <article class="product-card product-card--blue">
+            <div class="product-card__top"><span class="product-icon" aria-hidden="true">⌂</span><span class="product-tag">A PLACE OF YOUR OWN</span></div>
+            <h3>Home sweet home</h3>
+            <p>Friendly guidance for figuring out your next front door.</p>
+            <a href="#contact" class="text-link">Explore home loans <span aria-hidden="true">↗</span></a>
+            <span class="product-card__decoration" aria-hidden="true">03</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="feature-section" id="features">
+        <div class="feature-section__inner section-shell">
+          <div class="feature-copy">
+            <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span> THE MEDINOVA DIFFERENCE</p>
+            <h2>Big-bank tools.<br />Small-town <em>heart.</em></h2>
+            <p>We believe good banking should feel less like banking. So we made the helpful stuff easy, and the human stuff even easier.</p>
+            <a class="button button--light" href="#community">A little more about us <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="feature-list">
+            <article><span class="feature-number">01</span><div><h3>See the whole picture</h3><p>One calm, clear place for your accounts and goals.</p></div><span class="feature-arrow" aria-hidden="true">↗</span></article>
+            <article><span class="feature-number">02</span><div><h3>Help from a real human</h3><p>Good questions deserve thoughtful answers.</p></div><span class="feature-arrow" aria-hidden="true">↗</span></article>
+            <article><span class="feature-number">03</span><div><h3>Room to grow at your pace</h3><p>Your goals are yours. We’re here for the journey.</p></div><span class="feature-arrow" aria-hidden="true">↗</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="community-section section-shell" id="community">
+        <div class="community-art" aria-hidden="true">
+          <div class="community-art__sun"></div>
+          <div class="mountain mountain--back"></div>
+          <div class="mountain mountain--front"></div>
+          <span class="community-art__label">47°36′N&nbsp; 122°20′W</span>
+          <span class="community-art__flower">✳</span>
+        </div>
+        <div class="community-copy">
+          <p class="eyebrow"><span class="eyebrow__line"></span> OUR ROOTS RUN DEEP</p>
+          <h2>Seattle is more than<br />where we’re <em>based.</em></h2>
+          <p>It’s the neighbors we show up for, the small businesses we believe in, and the place we’re lucky enough to call home.</p>
+          <a class="text-link" href="#contact">Get to know your neighbors <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="cta-section section-shell" id="contact">
+        <div><p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span> YOUR NEXT CHAPTER, YOUR CALL</p><h2>Ready when <em>you are.</em></h2></div>
+        <button class="button button--light" type="button" data-dialog="accounts">Let’s find your fit <span aria-hidden="true">↗</span></button>
+        <span class="cta-decoration" aria-hidden="true">✳</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand--footer" href="#home" aria-label="Medinova Seattle Bank home">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M20 4 35 12.5v15L20 36 5 27.5v-15L20 4Z" stroke="currentColor" stroke-width="2"/><path d="M20 11v18M11 20h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+        <span class="brand__name">medinova<span>seattle bank</span></span>
+      </a>
+      <p>Rooted in Seattle. Here for your next.</p>
+      <div class="footer-bottom"><span>© 2026 Medinova Seattle Bank · Investor concept demo</span><span>All account data is simulated. No real accounts or financial services.</span></div>
+    </footer>
+
+    <dialog class="info-dialog" aria-labelledby="dialog-title">
+      <button class="info-dialog__close" type="button" aria-label="Close dialog">×</button>
+      <span class="dialog-icon" aria-hidden="true">✳</span>
+      <p class="eyebrow"><span class="eyebrow__line"></span> A FRIENDLY HEADS-UP</p>
+      <h2 id="dialog-title">Welcome to the investor preview.</h2>
+      <p class="dialog-message">This is a fictional banking concept with simulated account data. No sign-in is needed or collected, and no real accounts, funds, or financial services are connected.</p>
+      <button class="button button--dark dialog-done" type="button">Continue exploring</button>
+    </dialog>
+    <div class="dialog-backdrop" hidden></div>
+  </body>
+</html>
